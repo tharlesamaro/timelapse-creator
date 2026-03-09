@@ -1,0 +1,18 @@
+# Frames temporários gerados durante o processamento
+.timelapse_frames_temp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Output padrão
+timelapse_output.mp4
